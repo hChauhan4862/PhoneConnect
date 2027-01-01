@@ -13,7 +13,7 @@ RUN npm ci --no-audit --no-fund
 COPY web ./
 RUN npm run build
 
-FROM rust:1.100-bookworm AS builder
+FROM rust:1.101-bookworm AS builder
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends protobuf-compiler \
